@@ -1,0 +1,272 @@
+/**
+ * RapidCatalog for WooCommerce — Admin CSS
+ */
+
+/* ── Layout ───────────────────────────────────────────────────────────────── */
+.rapidcatalog-wrap {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.rapidcatalog-header {
+    margin-bottom: 30px;
+}
+
+.rapidcatalog-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2327;
+    margin-bottom: 6px;
+}
+
+.rapidcatalog-icon {
+    font-size: 32px;
+}
+
+.rapidcatalog-subtitle {
+    color: #646970;
+    font-size: 14px;
+    margin: 0;
+}
+
+.rapidcatalog-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 960px) {
+    .rapidcatalog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Card ─────────────────────────────────────────────────────────────────── */
+.rapidcatalog-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.rapidcatalog-card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e4e7;
+    background: #f6f7f7;
+}
+
+.rapidcatalog-card-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d2327;
+    margin: 0;
+}
+
+/* ── Form Fields ──────────────────────────────────────────────────────────── */
+.rapidcatalog-form {
+    padding: 20px;
+}
+
+.rapidcatalog-field {
+    margin-bottom: 18px;
+}
+
+.rapidcatalog-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 6px;
+}
+
+.rapidcatalog-field input[type="text"],
+.rapidcatalog-field input[type="password"],
+.rapidcatalog-field input[type="number"],
+.rapidcatalog-field select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #2c3338;
+    background: #fff;
+    transition: border-color 0.15s ease;
+    box-sizing: border-box;
+}
+
+.rapidcatalog-field input:focus,
+.rapidcatalog-field select:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+.rapidcatalog-field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.rapidcatalog-help {
+    font-size: 12px;
+    color: #646970;
+    margin: 4px 0 0;
+}
+
+.rapidcatalog-help a {
+    color: #2271b1;
+}
+
+.rapidcatalog-help ol {
+    margin: 4px 0 6px;
+    padding-left: 18px;
+    font-size: 12px;
+}
+
+.rapidcatalog-help ol li {
+    margin-bottom: 2px;
+}
+
+.rapidcatalog-help-note {
+    font-size: 11px;
+    color: #996800;
+    background: #fef8ee;
+    padding: 6px 10px;
+    border-radius: 4px;
+    border-left: 3px solid #dba617;
+    margin-top: 6px;
+}
+
+/* ── Actions ──────────────────────────────────────────────────────────────── */
+.rapidcatalog-actions {
+    display: flex;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.rapidcatalog-btn {
+    transition: all 0.15s ease;
+}
+
+.rapidcatalog-btn-generate {
+    font-size: 15px !important;
+    padding: 10px 28px !important;
+}
+
+/* ── Progress Bar ─────────────────────────────────────────────────────────── */
+.rapidcatalog-progress-section {
+    margin-bottom: 20px;
+}
+
+.rapidcatalog-progress-bar-wrap {
+    width: 100%;
+    height: 32px;
+    background: #e2e4e7;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.rapidcatalog-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #2271b1, #135e96);
+    border-radius: 6px;
+    transition: width 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+}
+
+.rapidcatalog-progress-bar span {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rapidcatalog-progress-info {
+    text-align: center;
+    font-size: 13px;
+    color: #646970;
+    margin: 8px 0 0;
+}
+
+/* ── Generator Section ────────────────────────────────────────────────────── */
+.rapidcatalog-generator {
+    padding: 20px;
+}
+
+/* ── Status Message ───────────────────────────────────────────────────────── */
+.rapidcatalog-status-message {
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    border-left: 4px solid transparent;
+}
+
+.rapidcatalog-status-success {
+    background: #edfaef;
+    border-left-color: #00a32a;
+    color: #1a5e1f;
+}
+
+.rapidcatalog-status-error {
+    background: #fcf0f1;
+    border-left-color: #d63638;
+    color: #8a1c1f;
+}
+
+.rapidcatalog-status-warning {
+    background: #fef8ee;
+    border-left-color: #dba617;
+    color: #6e4a00;
+}
+
+.rapidcatalog-status-info {
+    background: #f0f6fc;
+    border-left-color: #2271b1;
+    color: #135e96;
+}
+
+/* ── Info Box ─────────────────────────────────────────────────────────────── */
+.rapidcatalog-info-box {
+    margin-top: 20px;
+    padding: 14px 18px;
+    background: #f6f7f7;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #50575e;
+}
+
+.rapidcatalog-info-box p {
+    margin: 0 0 6px;
+}
+
+.rapidcatalog-info-box ol {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.rapidcatalog-info-box li {
+    margin-bottom: 4px;
+}
+
+/* ── Spinner ──────────────────────────────────────────────────────────────── */
+.rapidcatalog-spin {
+    animation: rapidcatalog-rotate 1s linear infinite;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+@keyframes rapidcatalog-rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

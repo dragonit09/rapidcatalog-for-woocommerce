@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+/languages/*.mo
+/languages/*.po
+.vscode/
+.idea/
+.antigravity/
+.gemini/
